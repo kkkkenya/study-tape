@@ -1,0 +1,23 @@
+{
+ "name": "Study Tape",
+ "short_name": "Study Tape",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F3F0E8",
+ "theme_color": "#FF5B14",
+ "description": "Voice-first planner that sorts what you say.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
